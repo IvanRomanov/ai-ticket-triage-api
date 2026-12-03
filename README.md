@@ -1,4 +1,5 @@
 <img width="1200" height="664" alt="screenshot" src="https://github.com/user-attachments/assets/1ad59457-32f3-4279-8395-763b6efd4e8b" />
+
 # AI Ticket Triage API
 
 A FastAPI service that classifies support tickets into a category and urgency level. It works out of the box using deterministic rules and can optionally call an OpenAI-compatible chat-completions endpoint when an API key is configured.
